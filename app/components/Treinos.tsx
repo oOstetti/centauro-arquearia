@@ -42,7 +42,7 @@ export default function Treinos() {
           <h2 className="max-w-3xl text-4xl font-black uppercase leading-[0.95] tracking-[-0.04em] md:text-6xl lg:text-7xl">
             Evolução
 
-            <span className="block text-transparent [-webkit-text-stroke:1px_rgba(24,24,24,0.5)]">
+            <span className="block text-zinc-400">
               flecha a flecha.
             </span>
           </h2>

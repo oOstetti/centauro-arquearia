@@ -20,7 +20,7 @@ export default function Navbar() {
         <a href="#inicio" className="flex items-center gap-3">
           <div className="relative h-12 w-12 overflow-hidden rounded-full bg-[#1f1f1d]">
             <Image
-              src="/logo/logo-centauro.png"
+              src="/logo/logo-centauro-transparente.png"
               alt="Símbolo da Centauro Arquearia"
               fill
               sizes="48px"
