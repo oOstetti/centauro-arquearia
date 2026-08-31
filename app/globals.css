@@ -27,3 +27,119 @@ body {
 }
 
 
+/* =========================================================
+   HERO - FLECHAS ANIMADAS
+   ========================================================= */
+
+.hero-arrow {
+  pointer-events: none;
+  z-index: 2;
+  will-change: transform, opacity;
+}
+
+/* Flecha principal dourada */
+.hero-arrow-gold {
+  animation: centauro-arrow-gold 7s ease-in-out infinite;
+}
+
+/* Segunda flecha */
+.hero-arrow-white {
+  animation: centauro-arrow-white 9s ease-in-out infinite;
+  animation-delay: 3.5s;
+}
+
+
+/* =========================================================
+   HERO - FLECHAS ANIMADAS
+   ========================================================= */
+
+.hero-arrow {
+  pointer-events: none;
+  z-index: 2;
+
+  will-change: transform, opacity;
+
+  animation-name: centauro-arrow-flight;
+  animation-timing-function: cubic-bezier(0.2, 0.7, 0.3, 1);
+  animation-iteration-count: infinite;
+}
+
+
+/* Flecha principal */
+.hero-arrow-gold {
+  animation-duration: 7s;
+  animation-delay: 0s;
+}
+
+
+/* Flecha superior */
+.hero-arrow-2 {
+  animation-duration: 8.5s;
+  animation-delay: -3s;
+}
+
+
+/* Flecha central */
+.hero-arrow-3 {
+  animation-duration: 6.5s;
+  animation-delay: -5s;
+}
+
+
+/* Flecha inferior */
+.hero-arrow-4 {
+  animation-duration: 9.5s;
+  animation-delay: -6.5s;
+}
+
+
+/* Flecha mais distante */
+.hero-arrow-5 {
+  animation-duration: 11s;
+  animation-delay: -8s;
+}
+
+
+/* =========================================================
+   MOVIMENTO
+   ========================================================= */
+
+@keyframes centauro-arrow-flight {
+  0% {
+    transform: translateX(-750px);
+    opacity: 0;
+  }
+
+  7% {
+    opacity: 0;
+  }
+
+  13% {
+    opacity: 1;
+  }
+
+  70% {
+    opacity: 1;
+  }
+
+  82% {
+    opacity: 0;
+  }
+
+  100% {
+    transform: translateX(calc(100vw + 750px));
+    opacity: 0;
+  }
+}
+
+
+/* =========================================================
+   REDUZ MOVIMENTO PARA QUEM PREFERE
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-arrow {
+    display: none;
+    animation: none;
+  }
+}
