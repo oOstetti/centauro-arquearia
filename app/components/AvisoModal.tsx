@@ -139,7 +139,7 @@ export default function AvisoModal() {
         </p>
 
         <p className="mt-6 text-sm font-black uppercase tracking-[0.15em]">
-          Nos vemos em 2027!
+          Nos vemos em Fevereiro 2027!
         </p>
 
         {/* Botão principal */}
