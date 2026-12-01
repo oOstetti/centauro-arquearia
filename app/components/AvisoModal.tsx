@@ -22,7 +22,11 @@ export default function AvisoModal() {
 
     if (expirado) return;
 
-    if (sessionStorage.getItem(AVISO.id)) return;
+    function registrarFechamento() {
+    if (dialogRef.current?.open) return;
+
+    document.body.style.overflow = "";
+    }
 
     if (!dialog.open) dialog.showModal();
 
