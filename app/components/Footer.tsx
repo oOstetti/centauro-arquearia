@@ -92,7 +92,7 @@ export default function Footer() {
         <p className="text-xs text-neutral-500">
           Desenvolvido por{" "}
           <a
-            href="URL_DO_SEU_PORTFOLIO"
+            href="https://www.felipeostettiferri.com"
             target="_blank"
             rel="noopener noreferrer"
             className="text-neutral-400 hover:text-white transition-colors duration-300"
