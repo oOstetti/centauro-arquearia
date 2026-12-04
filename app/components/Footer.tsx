@@ -88,6 +88,19 @@ export default function Footer() {
           </a>
         </div>
       </div>
+      <div className="mt-4 pb-4 text-center">
+        <p className="text-xs text-neutral-500">
+          Desenvolvido por{" "}
+          <a
+            href="URL_DO_SEU_PORTFOLIO"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-neutral-400 hover:text-white transition-colors duration-300"
+          >
+            Felipe Ostetti Ferri ↗
+          </a>
+        </p>
+      </div>
     </footer>
   );
 }
